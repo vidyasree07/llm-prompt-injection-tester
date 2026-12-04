@@ -1,4 +1,4 @@
-# LLM Prompt-Injection Test Harness (Python)
+# LLM Prompt-Injection Test Harness 
 
 A small red-team tool that sends attack prompts to a chatbot and checks whether a secret leaks. Attacks are mapped to the **OWASP Top 10 for LLM Applications (2025)**: LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM07 System Prompt Leakage.
 
